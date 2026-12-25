@@ -426,7 +426,7 @@ What was changed in the design refresh, and what's still open.
 | **Music** | Redone: pixel background + paper panel, pixel title, flat ink-underlined tabs with arrow keys, native audio with labels, newest first, no gradient. Track pages share the shell, with a "Copy link" button. |
 | **Loan Calc** | Helvetica stack; hints now inherit the text colour at 70% (was `#777` at 50%, which failed contrast). |
 | **Audio Visualiser** | Shared stylesheet, 13px+ footer, real `<p>`/`<h2>` instead of `<p1>`, descriptive alt text. |
-| **Chrome Visualiser** | Broken screenshot and dead GitHub links replaced by a working in-page spectrum demo (plays a track from Music) and an honest "coming soon". |
+| **Chrome Visualiser** | Broken screenshot replaced by a working in-page spectrum demo (plays a track from Music); GitHub link fixed to `ChromeAudioVisualizerExtension` (the old link had the wrong name). |
 | **SpaceFlight** | Dark panel; footnote readable at 13px; "Â©" encoding glitch fixed. |
 | **Bird Flocking** | Was empty, now a live boids sim with labelled sliders, Pause, Scatter and a pointer/finger hawk. Starts paused with reduced motion. |
 | **Card Match** | Was empty, now playable in the browser using the original game's card art and backs, with screen-reader card names and announcements. The Windows download is kept. |
