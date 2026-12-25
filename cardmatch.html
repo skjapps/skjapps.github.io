@@ -1,0 +1,66 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Card Match</title>
+    <link rel="icon" href="/assets/img/joker.png" type="image/png">
+    <link rel="stylesheet" href="https://fonts.cdnfonts.com/css/tiny-box">
+    <link rel="stylesheet" href="/assets/css/skj.css">
+    <link rel="stylesheet" href="/cardmatch/styles.css">
+</head>
+
+<body class="subpage">
+    <main class="panel">
+        <a href="/" class="home-button" aria-label="Home" title="Home">
+            <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3 1.5 12H5v9h5v-6h4v6h5v-9h3.5z"/></svg>
+        </a>
+
+        <h1 class="page-title">Card Match</h1>
+
+        <p class="lede">Flip two cards, find the pairs. That's it. This is a browser version of the old Windows
+            game, using the same card art.</p>
+
+        <div class="controls">
+            <label>Size
+                <select id="size">
+                    <option value="8">4 × 4</option>
+                    <option value="12">4 × 6</option>
+                    <option value="18">6 × 6</option>
+                </select>
+            </label>
+            <label>Card back
+                <select id="back">
+                    <option value="1">Yellow</option>
+                    <option value="2">Blue</option>
+                    <option value="3">bruh</option>
+                </select>
+            </label>
+            <button class="btn btn-small" id="new" type="button">New game</button>
+        </div>
+
+        <p class="scoreline">
+            Moves <strong id="moves">0</strong>
+            <span class="sep" aria-hidden="true">·</span> Time <strong id="time">0:00</strong>
+            <span class="sep" aria-hidden="true">·</span> Best <strong id="best">–</strong>
+        </p>
+
+        <div id="board" class="board" role="group" aria-label="Cards. Pick two to flip them."></div>
+
+        <p id="win" class="win" hidden role="status"></p>
+        <p id="sr-status" class="visually-hidden" aria-live="polite"></p>
+
+        <p>Want the original? Click the joker to download it.</p>
+        <a class="download" href="/projects/cardmatch.zip" title="Download Card Match (Windows, .zip)">
+            <img src="/assets/img/joker.png" alt="Download Card Match for Windows">
+        </a>
+        <p class="note">Windows only. It's unsigned, so Windows might warn you about it.</p>
+
+        <footer class="site-footer">© skjapps. All rights reserved.</footer>
+    </main>
+
+    <script src="/cardmatch/script.js"></script>
+</body>
+
+</html>
