@@ -5,54 +5,57 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Chrome Audio Visualiser</title>
-    <link rel="icon" href="audiovisualiser/assets/img/favicon.png" type="image/png">
-
-    <!--  Styles  -->
-    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/animate.css/4.1.1/animate.min.css"/>
-    <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Roboto:wght@300&display=swap">
-    <link href="https://fonts.cdnfonts.com/css/tiny-box" rel="stylesheet">
-    <link rel="stylesheet" href="chromevisualiser/styles.css">
-    <script src="https://kit.fontawesome.com/40837cab78.js" crossorigin="anonymous"></script>
+    <link rel="icon" href="/audiovisualiser/assets/img/favicon.png" type="image/png">
+    <link rel="stylesheet" href="https://fonts.cdnfonts.com/css/tiny-box">
+    <link rel="stylesheet" href="/assets/css/skj.css">
+    <link rel="stylesheet" href="/chromevisualiser/styles.css">
 </head>
 
-<body>
-
-    <!--  Main Container  -->
-    <div class="container">
-        <!-- Home Button -->
-        <a href="index.html" class="home-button">
-            <i class="fa fa-home"></i>
+<body class="subpage">
+    <main class="panel">
+        <a href="/" class="home-button" aria-label="Home" title="Home">
+            <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3 1.5 12H5v9h5v-6h4v6h5v-9h3.5z"/></svg>
         </a>
 
-        <a href="https://github.com/skjapps/ChromeAudioVisualiser">
-            <h1>Chrome Audio Visualiser</h1>
-        </a>
+        <h1 class="page-title">Chrome Audio Visualiser</h1>
 
-        <p1>A Chrome extension that brings audio spectrum visualisation to your browser.
+        <p class="lede">A Chrome extension that brings audio spectrum visualisation to your browser.
             Inspired by the <a href="/audiovisualiser">desktop Audio Visualiser</a>,
-            this extension visualises audio directly in Chrome — no extra software needed.</p1>
+            it visualises whatever tab is playing audio, no extra software needed.</p>
 
-        <img class="screenshots" src="chromevisualiser/assets/img/demo.gif" alt="demo screenshot">
+        <section class="demo" aria-label="Live demo">
+            <canvas id="spectrum" width="880" height="240" role="img" aria-label="Spectrum visualiser: light bars on black that move with the music"></canvas>
+            <div class="controls">
+                <button class="btn" id="play" type="button">Play demo</button>
+                <label>Bars <input id="bars" type="range" min="16" max="128" step="8" value="64"></label>
+                <label>Style
+                    <select id="style">
+                        <option value="bars">Bars</option>
+                        <option value="mirror">Mirror</option>
+                        <option value="line">Line</option>
+                    </select>
+                </label>
+            </div>
+            <p class="note">This is the same idea running right here on the page, playing
+                <a href="/music/deadhau1/">Thriving Rodents</a> from the music page.</p>
+        </section>
 
-        <p1 style="text-align: left;">Features:
+        <section class="features">
+            <h2>Features</h2>
             <ul>
                 <li>Live audio spectrum visualisation in the browser</li>
-                <li>Customisable colours, bar count, and style</li>
+                <li>Customisable colours, bar count and style</li>
                 <li>Works with any tab playing audio in Chrome</li>
             </ul>
-        </p1>
+        </section>
 
-        <p1>Click the icon below to install!</p1>
-        <a href="https://github.com/skjapps/ChromeAudioVisualiser/releases/latest">
-            <img class="download" src="audiovisualiser/assets/img/favicon.png" alt="chromevisualisericon">
-        </a>
+        <p class="status">Not on the Chrome Web Store yet, coming soon.</p>
 
-        <footer>
-            © 2024 skjapps. All rights reserved.
-        </footer>
-    </div>
+        <footer class="site-footer">© 2024 skjapps. All rights reserved.</footer>
+    </main>
 
-    <script src="chromevisualiser/script.js"></script>
+    <audio id="track" src="/music/audio/ThrivingRodents.mp3" preload="none" crossorigin="anonymous"></audio>
+    <script src="/chromevisualiser/script.js"></script>
 </body>
 
 </html>

@@ -147,8 +147,9 @@ export function CarouselPanel({
           size="icon"
           className="z-10 absolute left-0 top-1/2 -translate-y-1/2 bg-white/20 hover:bg-white/30 backdrop-blur-sm"
           onClick={() => navigateCarousel('left')}
+          aria-label="Previous panel"
         >
-          <ChevronLeft className="h-6 w-6" />
+          <ChevronLeft className="h-6 w-6" aria-hidden="true" />
         </Button>
 
         {/* Carousel Content */}
@@ -218,19 +219,28 @@ export function CarouselPanel({
           size="icon"
           className="z-10 absolute right-0 top-1/2 -translate-y-1/2 bg-white/20 hover:bg-white/30 backdrop-blur-sm"
           onClick={() => navigateCarousel('right')}
+          aria-label="Next panel"
         >
-          <ChevronRight className="h-6 w-6" />
+          <ChevronRight className="h-6 w-6" aria-hidden="true" />
         </Button>
         {/* Carousel Indicators */}
         <div className="absolute bottom-0 left-0 right-0 flex justify-center py-2">
           {panels.map((_, index) => (
             <button
               key={index}
+              type="button"
               onClick={() => goToPanel(index)}
-              className={`w-[10px] h-[10px] rounded-full mx-[5px] transition-colors duration-300 cursor-pointer ${
-                index === currentIndex ? 'bg-white' : 'bg-white/50'
-              }`}
-            />
+              aria-label={`Panel ${index + 1} of ${panels.length}`}
+              aria-current={index === currentIndex ? 'true' : undefined}
+              className="grid h-6 w-6 cursor-pointer place-items-center rounded-full bg-transparent p-0"
+            >
+              <span
+                aria-hidden="true"
+                className={`block h-[10px] w-[10px] rounded-full ring-1 ring-black/40 transition-colors duration-300 ${
+                  index === currentIndex ? 'bg-white' : 'bg-white/50'
+                }`}
+              />
+            </button>
           ))}
         </div>
       </div>

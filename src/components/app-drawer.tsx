@@ -28,6 +28,11 @@ export const AppDrawer: React.FC<AppDrawerProps> = ({ buttons, onClose, show }) 
   return (
     <div
       ref={containerRef}
+      role="dialog"
+      aria-modal="true"
+      aria-label="All apps"
+      aria-hidden={!show}
+      onKeyDown={e => { if (e.key === 'Escape') onClose(); }}
       className={`fixed inset-0 z-50 flex items-center justify-center p-6 transition-[opacity,transform] duration-300 ease-in-out ${show ? 'opacity-100 pointer-events-auto scale-100' : 'opacity-0 pointer-events-none scale-95'}`}
       onMouseDown={handleBackdropClick}
     >
@@ -44,10 +49,12 @@ export const AppDrawer: React.FC<AppDrawerProps> = ({ buttons, onClose, show }) 
             <div key={i} className="flex flex-col items-center gap-2">
               <ShineButton
                 backgroundImage={btn.image}
+                aria-label={btn.label}
+                tabIndex={show ? 0 : -1}
                 className="w-16 h-16 md:w-20 md:h-20 aspect-square"
                 onClick={btn.onClick}
               />
-              <span className="text-xs font-medium text-gray-800 text-center leading-tight select-none">
+              <span aria-hidden="true" className="text-xs font-medium text-gray-900 text-center leading-tight select-none">
                 {btn.label}
               </span>
             </div>
@@ -56,9 +63,10 @@ export const AppDrawer: React.FC<AppDrawerProps> = ({ buttons, onClose, show }) 
         <button
           onClick={onClose}
           className="absolute left-1/2 bottom-6 -translate-x-1/2 bg-gray-700 text-white rounded-full p-3 shadow-lg hover:bg-gray-600 transition-colors z-10 flex items-center justify-center"
-          aria-label="Close"
+          aria-label="Close apps"
+          tabIndex={show ? 0 : -1}
         >
-          <X size={28} />
+          <X size={28} aria-hidden="true" />
         </button>
       </div>
     </div>

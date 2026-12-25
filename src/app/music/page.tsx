@@ -1,31 +1,21 @@
 'use client';
 
 import { useState, useEffect } from 'react';
-import { Button } from '@/components/ui/button';
-import { Card, CardContent } from '@/components/ui/card';
-import { Tabs, TabsList, TabsTrigger, TabsContent } from '@/components/ui/tabs';
-import { ArrowLeft, Volume2 } from 'lucide-react';
-import Image from 'next/image';
-
-interface MusicPost {
-  id: string;
-  title: string;
-  date: string;
-  description?: string;
-  audioFile: string;
-  coverImage?: string;
-  tab?: string;
-}
+import { SubpageShell } from '@/components/subpage-shell';
+import { Track, type MusicPost } from '@/components/track';
 
 export default function MusicPage() {
   const [posts, setPosts] = useState<MusicPost[]>([]);
   const [loading, setLoading] = useState(true);
+  const [activeTab, setActiveTab] = useState<string | null>(null);
 
   useEffect(() => {
     const loadPosts = async () => {
       try {
         const res = await fetch('/music/posts.json');
-        const data = await res.json();
+        const data: MusicPost[] = await res.json();
+        // newest first
+        data.sort((a, b) => b.date.localeCompare(a.date));
         setPosts(data);
       } catch (error) {
         console.error('Error loading music posts:', error);
@@ -36,125 +26,72 @@ export default function MusicPage() {
     loadPosts();
   }, []);
 
-  const formatDate = (dateString: string) => {
-    return new Date(dateString).toLocaleDateString('en-US', {
-      year: 'numeric',
-      month: 'long',
-      day: 'numeric'
-    });
-  };
-
-  if (loading) {
-    return (
-      <div className="min-h-screen bg-gradient-to-br from-purple-900 via-blue-900 to-indigo-900 flex items-center justify-center">
-        <div className="text-white text-xl">Loading music...</div>
-      </div>
-    );
-  }
-
-  // Group posts by tab/category
+  // Group posts by tab, keeping the order tabs first appear in posts.json
   const tabMap: Record<string, MusicPost[]> = {};
   posts.forEach((post) => {
     const tab = post.tab || 'Other';
     if (!tabMap[tab]) tabMap[tab] = [];
     tabMap[tab].push(post);
   });
-  const tabNames = Object.keys(tabMap);
-  const defaultTab = tabNames[0] || 'Other';
+  const tabNames = Object.keys(tabMap).sort((a, b) => {
+    const order = ['Demos', 'WIP'];
+    const ia = order.indexOf(a), ib = order.indexOf(b);
+    return (ia === -1 ? 99 : ia) - (ib === -1 ? 99 : ib);
+  });
+  const current = activeTab && tabMap[activeTab] ? activeTab : tabNames[0];
 
   return (
-    <div className="min-h-screen bg-gradient-to-br from-purple-900 via-blue-900 to-indigo-900">
-      <div className="container mx-auto p-4">
-        {/* Back Button */}
-        <Button
-          variant="ghost"
-          className="text-white hover:bg-white/20"
-          onClick={() => window.history.back()}
-        >
-          <ArrowLeft className="mr-2 h-4 w-4" />
-          Back
-        </Button>
-        {/* Music Title */}
-        <div className="text-center">
-          <h1 className="text-4xl md:text-6xl font-bold text-white mb-4">
-            Music
-          </h1>
-          <p className="text-xl text-gray-300 max-w-2xl mx-auto">
-            Some tracks I&apos;ve been working on. Click play to listen!
-          </p>
-        </div>
-        {/* Music Platform Links */}
-        <div className="flex justify-center gap-6 m-4"></div>
-        {/* Tabbed Music Posts */}
-        <div className="max-w-2xl mx-auto mt-8">
-          <Tabs defaultValue={defaultTab} className="w-full">
-            <TabsList className="mb-4 w-full">
-              {tabNames.map((tab) => (
-                <TabsTrigger key={tab} value={tab} className="capitalize">
-                  {tab}
-                </TabsTrigger>
-              ))}
-            </TabsList>
-            {tabNames.map((tab) => (
-              <TabsContent key={tab} value={tab} className="space-y-6">
-                {tabMap[tab].map((post) => (
-                  <Card key={post.id} className="bg-white/10 backdrop-blur-md border-white/20 hover:bg-white/20 transition-all duration-300">
-                    <CardContent className="flex flex-col items-center align-middle">
-                      <div className="flex flex-col sm:flex-row align-middle justify-center items-center sm:items-start space-y-4 sm:space-y-0 sm:space-x-4">
-                        <div className="flex-shrink-0 flex flex-row items-center space-x-2 space-y-2">
-                          {/* Cover Image */}
-                          {post.coverImage ? (
-                            <Image
-                              src={post.coverImage}
-                              alt={post.title}
-                              width={80}
-                              height={80}
-                              className="w-20 h-20 object-cover rounded-lg"
-                            />
-                          ) : (
-                            <div className="w-20 h-20 bg-gradient-to-br from-purple-500 to-blue-500 rounded-lg flex items-center justify-center">
-                              <Volume2 className="h-8 w-8 text-white" />
-                            </div>
-                          )}
-                          {/* Main Text */}
-                          <div className="flex-1 text-center sm:text-left">
-                            <h3 className="text-xl font-semibold text-white mb-1">{post.title}</h3>
-                            <p className="text-sm text-gray-300">{formatDate(post.date)}</p>
-                          </div>
-                          {/* The music */}
-                          <audio
-                            src={post.audioFile}
-                            controls
-                            className="mx-auto sm:my-4 flex align-middle"
-                          />
-                        </div>
-                      </div>
-                      <p className="text-gray-300 text-sm leading-relaxed text-center sm:text-left">{post.description}</p>
-                    </CardContent>
-                  </Card>
-                ))}
-                {tabMap[tab].length === 0 && (
-                  <div className="text-center py-12">
-                    <div className="text-white text-xl mb-4">No music posts in this tab</div>
-                    <p className="text-gray-300">
-                      Check back soon for new tracks!
-                    </p>
-                  </div>
-                )}
-              </TabsContent>
-            ))}
-          </Tabs>
-        </div>
-        {/* No music posts at all */}
-        {posts.length === 0 && (
-          <div className="text-center py-12">
-            <div className="text-white text-xl mb-4">No music posts yet</div>
-            <p className="text-gray-300">
-              Check back soon for new tracks!
-            </p>
+    <SubpageShell
+      title="Music"
+      lede={<>Some tracks I&apos;ve been working on. Click play to listen!</>}
+    >
+      <section className="w-full max-w-[720px]">
+        {loading && <p className="text-center text-[#6b6b6b]">Loading…</p>}
+
+        {!loading && posts.length === 0 && (
+          <p className="text-center text-[#6b6b6b]">Nothing here yet. Check back soon.</p>
+        )}
+
+        {tabNames.length > 1 && (
+          <div role="tablist" aria-label="Track categories" className="flex gap-6 border-b border-[#dddddd]">
+            {tabNames.map((tab, i) => {
+              const selected = tab === current;
+              return (
+                <button
+                  key={tab}
+                  role="tab"
+                  type="button"
+                  id={`tab-${tab}`}
+                  aria-selected={selected}
+                  aria-controls="track-panel"
+                  tabIndex={selected ? 0 : -1}
+                  onClick={() => setActiveTab(tab)}
+                  onKeyDown={(e) => {
+                    if (e.key !== 'ArrowRight' && e.key !== 'ArrowLeft') return;
+                    e.preventDefault();
+                    const next = tabNames[(i + (e.key === 'ArrowRight' ? 1 : -1) + tabNames.length) % tabNames.length];
+                    setActiveTab(next);
+                    document.getElementById(`tab-${next}`)?.focus();
+                  }}
+                  className={`-mb-px cursor-pointer border-0 border-b-2 bg-transparent px-1 pt-2 pb-2 text-base focus-visible:outline-3 focus-visible:outline-offset-2 focus-visible:outline-[#0f0f0f] focus-visible:shadow-[0_0_0_7px_#45c8d4] ${
+                    selected ? 'border-[#0f0f0f] font-bold text-[#0f0f0f]' : 'border-transparent text-[#6b6b6b] hover:text-[#0f0f0f]'
+                  }`}
+                >
+                  {tab} <span className="font-normal text-[#6b6b6b]">({tabMap[tab].length}<span className="sr-only"> tracks</span>)</span>
+                </button>
+              );
+            })}
           </div>
         )}
-      </div>
-    </div>
+
+        {current && (
+          <div role="tabpanel" id="track-panel" aria-labelledby={`tab-${current}`} className="divide-y divide-[#dddddd]">
+            {tabMap[current].map((post) => (
+              <Track key={post.id} post={post} />
+            ))}
+          </div>
+        )}
+      </section>
+    </SubpageShell>
   );
-} 
+}

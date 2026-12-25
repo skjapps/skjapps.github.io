@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Bird Flocking</title>
+    <link rel="icon" href="/assets/img/bird.png" type="image/png">
+    <link rel="stylesheet" href="https://fonts.cdnfonts.com/css/tiny-box">
+    <link rel="stylesheet" href="/assets/css/skj.css">
+    <link rel="stylesheet" href="/birdflocking/styles.css">
+</head>
+
+<body class="subpage">
+    <main class="panel">
+        <a href="/" class="home-button" aria-label="Home" title="Home">
+            <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3 1.5 12H5v9h5v-6h4v6h5v-9h3.5z"/></svg>
+        </a>
+
+        <h1 class="page-title">Bird Flocking</h1>
+
+        <p class="lede">A flocking simulation (boids). Every bird only follows three rules: don't crash into your
+            neighbours, fly the same way they're flying, and stay close to the group. Nobody is in charge, but you
+            still get a flock.</p>
+
+        <div class="sky-wrap">
+            <canvas id="sky" role="img" aria-label="Animated flock of small dark birds moving across a light grey sky"></canvas>
+        </div>
+
+        <div class="controls">
+            <label>Birds <input id="count" type="range" min="20" max="400" step="10" value="160"> <span id="count-out">160</span></label>
+            <label>Separation <input id="sep" type="range" min="0" max="3" step="0.1" value="1.5"></label>
+            <label>Alignment <input id="ali" type="range" min="0" max="3" step="0.1" value="1"></label>
+            <label>Cohesion <input id="coh" type="range" min="0" max="3" step="0.1" value="1"></label>
+        </div>
+        <div class="controls">
+            <button class="btn btn-small" id="scatter" type="button">Scatter</button>
+            <button class="btn btn-small" id="pause" type="button">Pause</button>
+            <label><input id="trails" type="checkbox"> Trails</label>
+        </div>
+
+        <p class="note">Move your mouse (or finger) over the sky to be the hawk. Set alignment to 0 and they just
+            mill about; set cohesion to 0 and the flock falls apart.</p>
+
+        <footer class="site-footer">© 2025 skjapps. All rights reserved.</footer>
+    </main>
+
+    <script src="/birdflocking/script.js"></script>
+</body>
+
+</html>

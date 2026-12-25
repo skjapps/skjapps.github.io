@@ -68,7 +68,7 @@ const appDrawerButtons: AppDrawerButton[] = [
   {
     image: '/assets/img/bird.png',
     label: 'Bird Flocking',
-    onClick: () => window.location.href = '/flockingsimulation',
+    onClick: () => window.location.href = '/birdflocking',
   },
   {
     image: '/assets/img/earth.png',
@@ -78,7 +78,7 @@ const appDrawerButtons: AppDrawerButton[] = [
   {
     image: '/assets/img/joker.png',
     label: 'Card Match',
-    onClick: () => window.location.href = '/cardgame',
+    onClick: () => window.location.href = '/cardmatch',
   },
   {
     image: '/assets/img/audiovisualiser.png', // TODO: replace with chrome ext icon
@@ -134,11 +134,11 @@ export default function HomePage() {
         {/* Top Navigation Bar */}
         <nav className="flex items-center justify-between h-16 px-4 shrink-0 rounded-[2vh] shadow-lg bg-white/20 backdrop-blur-md border border-white/30 animate__animated animate__fadeInDown animate__fast">
           <div style={{ width: 40, height: 40 }} aria-hidden="true" />
-          <div className="logo cursor-pointer" onClick={() => window.location.href = 'https://github.com/skjapps'}>
+          <a className="logo" href="https://github.com/skjapps" aria-label="skjapps on GitHub">
             <Image priority={true} src="/assets/img/logo.png" alt="skjapps" width={40} height={20} className="h-10 w-auto" />
-          </div>
-          <Button size="sm" onClick={handleAboutToggle}>
-            <HelpCircle />
+          </a>
+          <Button size="sm" onClick={handleAboutToggle} aria-label="About and contact" title="About and contact">
+            <HelpCircle aria-hidden="true" />
           </Button>
         </nav>
         {/* Main Content Area */}
@@ -175,28 +175,39 @@ export default function HomePage() {
         <div className="flex flex-row items-center bottom-0 left-0 right-0 h-20 shrink-0 pb-[env(safe-area-inset-bottom)] justify-evenly rounded-[2vh] shadow-lg bg-black/20 backdrop-blur-md border border-black/30 space-x-4 animate__animated animate__fadeInUp animate__fast">
           <ShineButton
             backgroundImage="/assets/img/loan.png"
+            aria-label="Loan Calc"
+            title="Loan Calc"
             className="w-16 h-16 md:w-14 md:h-14 sm:w-12 sm:h-12 max-w-[60px] max-h-[60px] aspect-square"
             onClick={() => window.location.href = '/loan'}
           />
           <ShineButton
             backgroundImage="/assets/img/audiovisualiser.png"
+            aria-label="Audio Visualiser"
+            title="Audio Visualiser"
             className="w-16 h-16 md:w-14 md:h-14 sm:w-12 sm:h-12 max-w-[60px] max-h-[60px] aspect-square"
             onClick={() => window.location.href = '/audiovisualiser'}
           />
           <ShineButton
             backgroundImage="/assets/img/music.png"
+            aria-label="Music"
+            title="Music"
             className="w-16 h-16 md:w-14 md:h-14 sm:w-12 sm:h-12 max-w-[60px] max-h-[60px] aspect-square"
             onClick={() => window.location.href = '/music'}
           />
           <ShineButton
             backgroundImage="/assets/img/vista.png"
+            aria-label="Vista"
+            title="Vista"
             className="w-16 h-16 md:w-14 md:h-14 sm:w-12 sm:h-12 max-w-[60px] max-h-[60px] aspect-square"
             onClick={() => window.location.href = '/vista'}
           />
           <ShineButton
             className="w-16 h-16 md:w-14 md:h-14 sm:w-12 sm:h-12 max-w-[60px] max-h-[60px] aspect-square"
+            aria-label="All apps"
+            title="All apps"
+            aria-expanded={showAppDrawer}
             onClick={() => setShowAppDrawer(!showAppDrawer)}>
-            <Grid3X3 size={50} className='size-10' />
+            <Grid3X3 size={50} className='size-10' aria-hidden="true" />
           </ShineButton>
         </div>
 

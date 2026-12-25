@@ -2,7 +2,7 @@
 body {
     margin: 0;
     padding: 0;
-    font-family: 'Roboto', sans-serif;
+    font-family: "Helvetica Neue", Helvetica, Arial, sans-serif;
     background-color: #f0f0f0;
     color: #333;
     transition: background-color 0.3s, color 0.3s; /* Smooth transition */
@@ -179,14 +179,14 @@ body[data-theme="black"] {
 
 .sound-hint {
     font-size: min(3vh, 3vw);
-    color: #777;
+    color: inherit;
     margin: 0;
     padding: 0vh max(6vh, 6vw);
 }
 
 .social-hint {
     font-size: min(2.5vh, 3.5vw);
-    color: #777;
+    color: inherit;
     margin: 0;
     padding: 0;
     display: flex; /* Use flexbox */
