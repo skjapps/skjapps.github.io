@@ -1,4 +1,4 @@
 :HL["/_next/static/chunks/4e951f0c684616ae.css","style"]
 :HL["https://cdnjs.cloudflare.com/ajax/libs/animate.css/4.1.1/animate.min.css","style"]
 :HL["https://fonts.cdnfonts.com/css/tiny-box","style"]
-0:{"buildId":"NKbfxjmCcFkRkAwETDeSh","tree":{"name":"","paramType":null,"paramKey":"","hasRuntimePrefetch":false,"slots":{"children":{"name":"__PAGE__","paramType":null,"paramKey":"__PAGE__","hasRuntimePrefetch":false,"slots":null,"isRootLayout":false}},"isRootLayout":true},"staleTime":300}
+0:{"buildId":"QdmVrPRBv7akucRTOSO5E","tree":{"name":"","paramType":null,"paramKey":"","hasRuntimePrefetch":false,"slots":{"children":{"name":"__PAGE__","paramType":null,"paramKey":"__PAGE__","hasRuntimePrefetch":false,"slots":null,"isRootLayout":false}},"isRootLayout":true},"staleTime":300}
