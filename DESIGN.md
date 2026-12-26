@@ -431,5 +431,6 @@ What was changed in the design refresh, and what's still open.
 | **Bird Flocking** | Was empty, now a live boids sim with labelled sliders, Pause, Scatter and a pointer/finger hawk. Starts paused with reduced motion. |
 | **Card Match** | Was empty, now playable in the browser using the original game's card art and backs, with screen-reader card names and announcements. The Windows download is kept. |
 | **Vista** | Untouched (built from a separate repo). |
+| **Employabee** | First in the dock. Finished files in `public/employabee`, built from the `browser-only` branch of `skjapps/job-copilot`: replace the whole folder, don't edit it. Has its own look on purpose. |
 
 Shared sub-page styles: `@public/assets/css/skj.css`.

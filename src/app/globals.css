@@ -1,6 +1,9 @@
 @import "tailwindcss";
 @import "tw-animate-css";
 
+/* Finished files with their own styles. Reading them would add those to this page too. */
+@source not "../../public/employabee";
+
 @custom-variant dark (&:is(.dark *));
 
 @theme inline {

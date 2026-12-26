@@ -42,7 +42,7 @@ export const AppDrawer: React.FC<AppDrawerProps> = ({ buttons, onClose, show }) 
         onMouseDown={e => e.stopPropagation()}
       >
         <div
-          className="w-full flex-1 grid grid-cols-6 gap-6 items-center justify-center"
+          className="w-full flex-1 grid grid-cols-3 sm:grid-cols-6 gap-6 items-center justify-center"
           style={{ justifyItems: 'center', alignContent: 'center' }}
         >
           {buttons.map((btn, i) => (

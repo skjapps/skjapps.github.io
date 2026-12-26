@@ -1,0 +1,31 @@
+3:"$Sreact.fragment"
+4:"/employabee/_next/static/chunks/2adiut-2k_yac.js"
+5:"/employabee/_next/static/chunks/0f028vuebrzvf.js"
+6:"/employabee/_next/static/chunks/2tz3p1gqmu6pi.js"
+7:"/employabee/_next/static/chunks/3-495438lnzw4.js"
+8:I[39756,["$4","$5","$6","$7"],"default"]
+9:I[37457,["$4","$5","$6","$7"],"default"]
+e:"/employabee/_next/static/chunks/29x2j-jav_esy.js"
+f:"/employabee/_next/static/chunks/2zdjfk9atcmgm.js"
+10:I[22016,["$4","$5","$6","$7","$e","$f"],""]
+11:I[97367,["$4","$5","$6","$7"],"OutletBoundary"]
+12:"$Sreact.suspense"
+15:"ViewportBoundary"
+16:I[97367,["$4","$5","$6","$7"],"$15"]
+17:"MetadataBoundary"
+18:I[97367,["$4","$5","$6","$7"],"$17"]
+19:I[27201,["$4","$5","$6","$7"],"IconMark"]
+b:X
+b:C
+c:X
+d:[["children",{"s":"__PAGE__","h":160,"d":{"r":["$","$3","c",{"children":[["$","div",null,{"className":"wrap py-8 sm:py-12","children":["$","div",null,{"data-slot":"card","className":"flex min-w-0 flex-col rounded-xl bg-card text-card-foreground mx-auto max-w-[840px]","children":["$","div",null,{"data-slot":"card-content","className":"p-4 sm:p-10 [&_a]:text-link [&_a]:underline [&_h2]:mt-8 [&_h2]:mb-2 [&_li]:my-2 [&_p]:my-3 [&_ul]:list-disc [&_ul]:pl-6","children":[["$","h1",null,{"children":"Terms of use"}],["$","p",null,{"className":"text-sm text-muted-foreground","children":"Last updated: 26 December 2026"}],["$","h2",null,{"children":"The short version"}],["$","ul",null,{"children":[["$","li",null,{"children":"This is a shelved project that you're welcome to play with. It's free, and nobody is running a service behind it."}],["$","li",null,{"children":[["$","b",null,{"children":"The jobs in it are made up."}]," You can't apply for them."]}],["$","li",null,{"children":[["$","b",null,{"children":"Read any CV or letter before you send it."}]," What you send is yours, and it has to be true."]}],["$","li",null,{"children":"Nothing is kept. Download anything you want before you close the tab."}]]}],["$","h2",null,{"children":"What it is"}],["$","p",null,{"children":["Employabee"," was made by skjapps, which is one person (\"we\"). It reads a CV, checks it, fits it to a job advert and keeps track of applications, all inside your browser. It isn't a recruitment agency, it doesn't apply for you, and no employer is involved. The employers in the example jobs are invented, and any likeness to a real one is an accident."]}],["$","h2",null,{"children":"Your CV"}],["$","ul",null,{"children":[["$","li",null,{"children":[["$","b",null,{"children":"It stays yours,"}]," and so does everything made from it. We never receive it. The ",["$","$L10",null,{"href":"/privacy","children":"privacy notice"}]," explains."]}],["$","li",null,{"children":[["$","b",null,{"children":"Only put in what's true."}]," A false CV can cost you the job, and can even be a crime."]}],["$","li",null,{"children":"The CVs, letters, scores and reasons come from simple built-in rules, and they get things wrong. Treat them as a draft and a rough guide."}]]}],["$","h2",null,{"children":"Keeping your work"}],["$","p",null,{"children":"Everything goes when you close the tab, and we can't get it back, as we never had it. Settings has a download for your CV, which you can upload here again later."}],["$","h2",null,{"children":"Using a real advert"}],["$","p",null,{"children":["You can paste in a real advert. Look at the original for the closing date and what they need. ",["$","b",null,{"children":"Watch out for scams:"}]," a real employer won't ask you to pay for a job, an interview or training up front."]}],["$","h2",null,{"children":"If something goes wrong"}],["$","p",null,{"children":"This is free and comes as it is. It may have mistakes, change or disappear without notice. We're not responsible for what an employer decides, for work lost when a tab closes, or for mistakes in a CV or letter that you could have spotted by reading it."}],["$","p",null,{"children":[["$","b",null,{"children":"Nothing here takes away your legal rights."}]," That includes our responsibility for death or injury caused by carelessness, and for fraud. These terms follow the law of England and Wales. If you live in Scotland or Northern Ireland, you can still use your own courts and keep the protection your own law gives you."]}]]}]}]}],null,["$","$L11",null,{"children":["$","$12",null,{"name":"Next.MetadataOutlet","children":"$@13"}]}]]}],"p":"$@14","v":null,"s":"$c"}}]]
+2:[["children",{"s":"terms","h":64,"d":{"r":["$","$3","c",{"children":[null,["$","$L8",null,{"parallelRouterKey":"children","template":["$","$L9",null,{}]}]]}],"p":"$@a","v":"$b","s":"$c"},"c":"$Qd"}]]
+1:[["children",{"s":"(public)","h":32,"c":"$Q2"}]]
+0:{"t":{"t":{"s":"","h":80,"c":"$Q1"},"h":{"r":["$","$3","h",{"children":[null,["$","$L16",null,{"children":[["$","meta","0",{"charSet":"utf-8"}],["$","meta","1",{"name":"viewport","content":"width=device-width, initial-scale=1"}]]}],["$","$L18",null,{"children":[["$","div",null,{"hidden":true,"children":["$","$12",null,{"name":"Next.Metadata","children":[["$","title","0",{"children":"Terms | Employabee"}],["$","meta","1",{"name":"description","content":"A job app that never quite existed. Have a play. Nothing you add leaves your browser."}],["$","link","2",{"rel":"icon","href":"/employabee/favicon.ico?favicon.0vx_4e96yu0_9.ico","sizes":"48x48","type":"image/x-icon"}],["$","link","3",{"rel":"icon","href":"/employabee/icon.svg?icon.0ld5bzv52lwhb.svg","sizes":"any","type":"image/svg+xml"}],["$","link","4",{"rel":"apple-touch-icon","href":"/employabee/apple-icon.png?apple-icon.3wb5hmog_p5mu.png","sizes":"180x180","type":"image/png"}],["$","$L19","5",{}]]}]}],null]}],null]}],"p":"$@1a","v":null,"s":"$c"}},"u":"$@1b","b":"rSA3TaxTHaMEDwudVzR9c"}
+13:null
+1b:true
+c:300
+c:C
+a:"$undefined"
+1a:"$undefined"
+14:"$undefined"

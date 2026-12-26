@@ -46,6 +46,11 @@ const carouselPanels: CarouselPanelData[] = [
 
 const appDrawerButtons: AppDrawerButton[] = [
   {
+    image: '/assets/img/employabee.svg',
+    label: 'Employabee',
+    onClick: () => window.location.href = '/employabee',
+  },
+  {
     image: '/assets/img/loan.png',
     label: 'Loan Calc',
     onClick: () => window.location.href = '/loan',
@@ -86,6 +91,9 @@ const appDrawerButtons: AppDrawerButton[] = [
     onClick: () => window.location.href = '/chromevisualiser',
   },
 ];
+
+// Six tiles have to fit a 320px phone, so they shrink a little there.
+const dockTile = 'flex-1 min-w-0 h-auto max-w-[60px] md:max-w-14 aspect-square has-[>svg]:px-0';
 
 export default function HomePage() {
   // All hooks at the top
@@ -172,42 +180,49 @@ export default function HomePage() {
         </main>
 
         {/* Bottom App Bar */}
-        <div className="flex flex-row items-center bottom-0 left-0 right-0 h-20 shrink-0 pb-[env(safe-area-inset-bottom)] justify-evenly rounded-[2vh] shadow-lg bg-black/20 backdrop-blur-md border border-black/30 space-x-4 animate__animated animate__fadeInUp animate__fast">
+        <div className="flex flex-row items-center bottom-0 left-0 right-0 h-20 shrink-0 pb-[env(safe-area-inset-bottom)] justify-evenly rounded-[2vh] shadow-lg bg-black/20 backdrop-blur-md border border-black/30 gap-2 px-2 sm:gap-4 animate__animated animate__fadeInUp animate__fast">
+          <ShineButton
+            backgroundImage="/assets/img/employabee.svg"
+            aria-label="Employabee"
+            title="Employabee"
+            className={dockTile}
+            onClick={() => window.location.href = '/employabee'}
+          />
           <ShineButton
             backgroundImage="/assets/img/loan.png"
             aria-label="Loan Calc"
             title="Loan Calc"
-            className="w-16 h-16 md:w-14 md:h-14 sm:w-12 sm:h-12 max-w-[60px] max-h-[60px] aspect-square"
+            className={dockTile}
             onClick={() => window.location.href = '/loan'}
           />
           <ShineButton
             backgroundImage="/assets/img/audiovisualiser.png"
             aria-label="Audio Visualiser"
             title="Audio Visualiser"
-            className="w-16 h-16 md:w-14 md:h-14 sm:w-12 sm:h-12 max-w-[60px] max-h-[60px] aspect-square"
+            className={dockTile}
             onClick={() => window.location.href = '/audiovisualiser'}
           />
           <ShineButton
             backgroundImage="/assets/img/music.png"
             aria-label="Music"
             title="Music"
-            className="w-16 h-16 md:w-14 md:h-14 sm:w-12 sm:h-12 max-w-[60px] max-h-[60px] aspect-square"
+            className={dockTile}
             onClick={() => window.location.href = '/music'}
           />
           <ShineButton
             backgroundImage="/assets/img/vista.png"
             aria-label="Vista"
             title="Vista"
-            className="w-16 h-16 md:w-14 md:h-14 sm:w-12 sm:h-12 max-w-[60px] max-h-[60px] aspect-square"
+            className={dockTile}
             onClick={() => window.location.href = '/vista'}
           />
           <ShineButton
-            className="w-16 h-16 md:w-14 md:h-14 sm:w-12 sm:h-12 max-w-[60px] max-h-[60px] aspect-square"
+            className={dockTile}
             aria-label="All apps"
             title="All apps"
             aria-expanded={showAppDrawer}
             onClick={() => setShowAppDrawer(!showAppDrawer)}>
-            <Grid3X3 size={50} className='size-10' aria-hidden="true" />
+            <Grid3X3 className='size-[70%]' aria-hidden="true" />
           </ShineButton>
         </div>
 
