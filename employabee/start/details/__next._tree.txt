@@ -1,0 +1,7 @@
+:HL["/employabee/_next/static/chunks/0dyrp__s0ev30.css","style"]
+:HL["/employabee/bee-head.svg","image"]
+4:[["children",{"s":"__PAGE__","h":160}]]
+3:[["children",{"s":"details","h":96,"c":"$Q4"}]]
+2:[["children",{"s":"start","h":64,"c":"$Q3"}]]
+1:[["children",{"s":"(app)","h":32,"c":"$Q2"}]]
+0:{"b":"rSA3TaxTHaMEDwudVzR9c","t":{"t":{"s":"","h":80,"c":"$Q1"}}}

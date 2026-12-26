@@ -1,0 +1,33 @@
+3:"$Sreact.fragment"
+4:"/employabee/_next/static/chunks/2adiut-2k_yac.js"
+5:"/employabee/_next/static/chunks/0f028vuebrzvf.js"
+6:"/employabee/_next/static/chunks/2tz3p1gqmu6pi.js"
+7:"/employabee/_next/static/chunks/3-495438lnzw4.js"
+8:I[39756,["$4","$5","$6","$7"],"default"]
+9:I[37457,["$4","$5","$6","$7"],"default"]
+e:"/employabee/_next/static/chunks/29x2j-jav_esy.js"
+f:"/employabee/_next/static/chunks/2zdjfk9atcmgm.js"
+10:I[22016,["$4","$5","$6","$7","$e","$f"],""]
+14:"ViewportBoundary"
+15:I[97367,["$4","$5","$6","$7"],"$14"]
+16:"MetadataBoundary"
+17:I[97367,["$4","$5","$6","$7"],"$16"]
+18:"$Sreact.suspense"
+19:I[27201,["$4","$5","$6","$7"],"IconMark"]
+b:X
+b:C
+c:X
+d:[["children",{"s":"__PAGE__","h":160,"d":{"r":["$","$3","c",{"children":[["$","div",null,{"className":"wrap py-8 sm:py-12","children":["$","div",null,{"data-slot":"card","className":"flex min-w-0 flex-col rounded-xl bg-card text-card-foreground mx-auto max-w-[840px]","children":["$","div",null,{"data-slot":"card-content","className":"p-4 sm:p-10 [&_a]:text-link [&_a]:underline [&_h2]:mt-8 [&_h2]:mb-2 [&_li]:my-2 [&_p]:my-3 [&_ul]:list-disc [&_ul]:pl-6","children":[["$","h1",null,{"children":"Privacy notice"}],["$","p",null,{"className":"text-sm text-muted-foreground","children":"Last updated: 26 December 2026"}],["$","h2",null,{"children":"The short version"}],["$","p",null,{"children":[["$","b",null,{"children":"We don't store anything about you, because we never get it."}]," ","Employabee"," runs in your browser. There are no accounts, no database and no server of ours for your CV to go to."]}],["$","h2",null,{"children":"What happens to your CV"}],["$","ul",null,{"children":[["$","li",null,{"children":"When you choose a CV file, your browser reads it on your own device. The file isn't uploaded."}],["$","li",null,{"children":"Your CV, the jobs you save, the CVs and letters made for them, and your notes are kept in this browser tab. The technical name is session storage."}],["$","li",null,{"children":[["$","b",null,{"children":"It's gone when you close the tab."}]," Some browsers bring it back if you reopen a tab you've just closed. To be sure, use ",["$","$L10",null,{"href":"/settings","children":"Clear everything"}]," in Settings first, above all on a shared computer."]}],["$","li",null,{"children":"Files you download are saved on your device like any other download. They stay there until you delete them."}],["$","li",null,{"children":"The page tells your browser not to contact anywhere except this website, so your browser would block it even if something went wrong."}]]}],["$","h2",null,{"children":"AI"}],["$","p",null,{"children":"There isn't any. It's off, as this app doesn't really exist. The example comparison was made with AI earlier, using a made-up person."}],["$","h2",null,{"children":"Cookies and tracking"}],["$","p",null,{"children":"No cookies, no analytics, no ads. If you change the colours or choose light or dark, that's kept in the same tab and goes with it."}],["$","h2",null,{"children":"Who else is involved"}],["$","ul",null,{"children":[["$","li",null,{"children":[["$","b",null,{"children":"GitHub"}]," hosts these pages. Like any web host, it sees your IP address when your browser asks for a page, and it keeps that for security. We don't get to see it. ",["$","a",null,{"href":"https://docs.github.com/en/site-policy/privacy-policies/github-general-privacy-statement","target":"_blank","rel":"noopener noreferrer","children":"GitHub's privacy statement"}]," says more."]}],["$","li",null,{"children":[["$","b",null,{"children":"Other websites."}]," The buttons on the Jobs page open a search on sites such as LinkedIn or Indeed, with the job title and place you typed. That only happens if you press one, and then their own rules apply."]}]]}],["$","h2",null,{"children":"Your rights"}],["$","p",null,{"children":["UK data protection law lets you ask an organisation for the information it holds about you, or ask it to correct or delete it. We hold none, so there's nothing for us to give you or delete. You already have the only copy. If you think that's wrong, you can complain to the ",["$","a",null,{"href":"https://ico.org.uk/make-a-complaint/","target":"_blank","rel":"noopener noreferrer","children":"Information Commissioner's Office"}],"."]}],["$","h2",null,{"children":"Who we are"}],["$","p",null,{"children":["Employabee"," was made by skjapps, which is one person. You can get in touch through ","$L11",". If this ever changes, this page will change first."]}]]}]}]}],null,"$L12"]}],"p":"$@13","v":null,"s":"$c"}}]]
+2:[["children",{"s":"privacy","h":64,"d":{"r":["$","$3","c",{"children":[null,["$","$L8",null,{"parallelRouterKey":"children","template":["$","$L9",null,{}]}]]}],"p":"$@a","v":"$b","s":"$c"},"c":"$Qd"}]]
+1:[["children",{"s":"(public)","h":32,"c":"$Q2"}]]
+0:{"t":{"t":{"s":"","h":80,"c":"$Q1"},"h":{"r":["$","$3","h",{"children":[null,["$","$L15",null,{"children":[["$","meta","0",{"charSet":"utf-8"}],["$","meta","1",{"name":"viewport","content":"width=device-width, initial-scale=1"}]]}],["$","$L17",null,{"children":[["$","div",null,{"hidden":true,"children":["$","$18",null,{"name":"Next.Metadata","children":[["$","title","0",{"children":"Privacy notice | Employabee"}],["$","meta","1",{"name":"description","content":"A job app that never quite existed. Have a play. Nothing you add leaves your browser."}],["$","link","2",{"rel":"icon","href":"/employabee/favicon.ico?favicon.0vx_4e96yu0_9.ico","sizes":"48x48","type":"image/x-icon"}],["$","link","3",{"rel":"icon","href":"/employabee/icon.svg?icon.0ld5bzv52lwhb.svg","sizes":"any","type":"image/svg+xml"}],["$","link","4",{"rel":"apple-touch-icon","href":"/employabee/apple-icon.png?apple-icon.3wb5hmog_p5mu.png","sizes":"180x180","type":"image/png"}],["$","$L19","5",{}]]}]}],null]}],null]}],"p":"$@1a","v":null,"s":"$c"}},"u":"$@1b","b":"rSA3TaxTHaMEDwudVzR9c"}
+1c:I[97367,["$4","$5","$6","$7"],"OutletBoundary"]
+11:["$","a",null,{"href":"https://github.com/skjapps","target":"_blank","rel":"noopener noreferrer","children":"github.com/skjapps"}]
+12:["$","$L1c",null,{"children":["$","$18",null,{"name":"Next.MetadataOutlet","children":"$@1d"}]}]
+1b:true
+c:300
+1d:null
+c:C
+a:"$undefined"
+1a:"$undefined"
+13:"$undefined"
